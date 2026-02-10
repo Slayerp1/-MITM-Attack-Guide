@@ -1,0 +1,59 @@
+MIT License
+
+Copyright (c) 2026 MITM Attack Guide Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+DISCLAIMER:
+
+This repository is provided for EDUCATIONAL and AUTHORIZED SECURITY TESTING purposes only.
+
+The techniques and tools described in this repository are powerful and can cause significant harm if misused. Users of this repository are solely responsible for:
+
+1. Obtaining proper written authorization before performing any security testing
+2. Complying with all applicable local, state, national, and international laws
+3. Understanding and adhering to the legal and ethical implications of these techniques
+4. Ensuring they have explicit permission to test the systems, networks, and applications they target
+
+UNAUTHORIZED ACCESS TO COMPUTER SYSTEMS IS ILLEGAL under laws including but not limited to:
+- Computer Fraud and Abuse Act (CFAA) in the United States
+- Computer Misuse Act in the United Kingdom
+- Similar legislation in other jurisdictions
+
+Violation of these laws may result in:
+- Criminal prosecution
+- Civil liability
+- Imprisonment
+- Substantial financial penalties
+
+The authors and contributors of this repository:
+- Do NOT condone illegal or unauthorized use of these techniques
+- Are NOT responsible for any misuse of the information provided
+- Are NOT liable for any damages caused by use or misuse of this information
+- Provide this content strictly for educational and authorized security research purposes
+
+By using this repository, you acknowledge that:
+- You understand the legal and ethical implications
+- You will only use this information for lawful purposes
+- You accept full responsibility for your actions
+- You will obtain proper authorization before any security testing
+
+USE AT YOUR OWN RISK.
